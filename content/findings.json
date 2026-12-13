@@ -1,0 +1,83 @@
+{
+  "kicker": "Preliminary findings",
+  "heading": "Five themes from the interview material",
+  "intro": "Themes are derived from the edited interview subtitle transcript available to the project and the field team's notes. They are preliminary: the edited SRT is not equivalent to ten separate verified transcripts, and no participant counts are claimed.",
+  "evidenceNote": "Quotations below are reproduced from the excerpts listed in the project brief and must be checked word-for-word against the recording before publication. They are not assigned to P01–P10 because the original records do not establish those attributions in the material available for this site.",
+  "themes": [
+    {
+      "id": "natural-cultural",
+      "letter": "A",
+      "name": "Natural and cultural resources",
+      "short": "Mountain scenery, rice fields, traditional weaving, farming life and local food.",
+      "detail": "Visitors described the valley through its landscape and its working culture: the mountains and rice fields, traditional Thai weaving, agricultural activity and local food. These resources appear to be experienced together rather than separately — the appeal of Bản Lác lies in seeing a place that is still lived in.",
+      "quotes": [],
+      "photo": "/assets/images/photo-03.jpg",
+      "order": 1,
+      "published": true
+    },
+    {
+      "id": "tourism-services",
+      "letter": "B",
+      "name": "Tourism services",
+      "short": "Local food, friendly and helpful service, welcoming hosts and perceived affordability.",
+      "detail": "Positive comments concerned local meals, welcoming hosts and helpful service. Affordability was also described as an advantage. These service qualities support the visitor experience, but the material does not yet establish how consistently they are delivered across all homestays or restaurants.",
+      "quotes": [
+        {
+          "text": "The people are very kind and helpful.",
+          "attribution": "Interview excerpt, edited subtitle transcript",
+          "participant": "Not attributed",
+          "verified": false
+        }
+      ],
+      "photo": "/assets/images/photo-01.jpg",
+      "order": 2,
+      "published": true
+    },
+    {
+      "id": "visitor-experience",
+      "letter": "C",
+      "name": "Visitor experience",
+      "short": "Peaceful atmosphere, fewer crowds, authentic countryside and opportunities to learn.",
+      "detail": "The strongest thread in the available material is experiential: a peaceful atmosphere, comparatively few visitors and a sense of authenticity. Visitors described learning about local culture and everyday rural life as part of what made the stay meaningful.",
+      "quotes": [],
+      "photo": "/assets/images/photo-02.jpg",
+      "order": 3,
+      "published": true
+    },
+    {
+      "id": "problems-and-difference",
+      "letter": "D",
+      "name": "Problems and different views",
+      "short": "Some visitors reported no significant problems; quietness and development were judged differently.",
+      "detail": "The material includes both positive and negative perspectives. Some participants said they had encountered no significant problems. Others understood quietness differently, and comparisons with Ninh Binh and Sa Pa appeared in the discussion of how developed Bản Lác feels. This is a difference in perception, not evidence of a community-wide conflict.",
+      "quotes": [],
+      "photo": "",
+      "order": 4,
+      "published": true
+    },
+    {
+      "id": "future-development",
+      "letter": "E",
+      "name": "Future development",
+      "short": "Protect the landscape, keep the calm, limit excessive building and safeguard local traditions.",
+      "detail": "Suggestions centred on preservation: keeping the natural landscape and the peaceful atmosphere, avoiding excessive hotel and restaurant development, and protecting local culture rather than changing it solely for visitors. These are visitor perspectives and must be weighed alongside residents' priorities.",
+      "quotes": [
+        {
+          "text": "We need to keep it quiet and to keep the nature.",
+          "attribution": "Interview excerpt, edited subtitle transcript",
+          "participant": "Not attributed",
+          "verified": false
+        },
+        {
+          "text": "Not to change just for the tourists.",
+          "attribution": "Interview excerpt, edited subtitle transcript",
+          "participant": "Not attributed",
+          "verified": false
+        }
+      ],
+      "photo": "",
+      "order": 5,
+      "published": true
+    }
+  ]
+}
