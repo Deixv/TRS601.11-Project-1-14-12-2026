@@ -3,12 +3,12 @@
   "intro": "Student names, roles, lecturer information and the submission date are editable placeholders. They are not reproduced from any reference document and can be completed through Pages CMS before submission.",
   "members": [
     {
-      "name": "[Student name 01]",
-      "role": "[Role / contribution]"
+      "name": "Nguyễn Thành Vinh",
+      "role": "Leader / Video editor / Web developer / Interviewer"
     },
     {
-      "name": "[Student name 02]",
-      "role": "[Role / contribution]"
+      "name": "Vũ Minh Lực",
+      "role": "Member / Recorder / Interviewer"
     },
     {
       "name": "[Student name 03]",
@@ -21,11 +21,11 @@
   ],
   "lecturer": {
     "label": "Course lecturer",
-    "value": "[Lecturer name]"
+    "value": "Hoàng Đoàn"
   },
   "course": {
     "label": "Course",
-    "value": "TRS601.16 · Project 1"
+    "value": "TRS601.11 · Project 1"
   },
   "group": {
     "label": "Group",
@@ -33,11 +33,11 @@
   },
   "institution": {
     "label": "Institution",
-    "value": "[University name]"
+    "value": "FPT University"
   },
   "submissionDate": {
     "label": "Submission date",
-    "value": "[Submission date]"
+    "value": "14/12/2026"
   },
   "acknowledgement": "We are grateful to the international visitors who gave their time and shared their impressions of Bản Lác, and to the local hosts who welcomed the research team.",
   "permissionStatus": "Consent for identifiable photographs and recordings is still being confirmed. Update this statement in content/team.json once documentation is complete — and do not publish identifiable material before that point."
