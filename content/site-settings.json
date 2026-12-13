@@ -1,0 +1,49 @@
+{
+  "siteName": "Bản Lác Field Study",
+  "wordmarkPrimary": "TRS601.16",
+  "wordmarkSecondary": "GROUP 03",
+  "nav": [
+    {
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "label": "Report",
+      "path": "/report"
+    },
+    {
+      "label": "Photos",
+      "path": "/photos"
+    },
+    {
+      "label": "Media",
+      "path": "/media"
+    }
+  ],
+  "navigationCta": {
+    "label": "Read the report",
+    "path": "/report"
+  },
+  "course": "TRS601.16",
+  "group": "Group 3",
+  "location": "Bản Lác, Mai Châu, Vietnam",
+  "footer": {
+    "statement": "What international visitors value in Bản Lác — and what they hope the valley keeps.",
+    "note": "An academic project for TRS601.16. Student names, lecturer details and the submission date remain editable placeholders until the research team supplies them.",
+    "copyright": "TRS601.16 / Project 1 · Group 3 · Bản Lác, Mai Châu, Vietnam",
+    "credits": "Qualitative field research · Mai Châu, Hòa Bình Province, Vietnam"
+  },
+  "academic": {
+    "institution": "[University name]",
+    "course": "TRS601.16 — Project 1",
+    "group": "Group 3",
+    "lecturer": "[Lecturer name]",
+    "submission": "[Submission date]"
+  },
+  "seo": {
+    "defaultDescription": "An academic field research website presenting international tourist views on Bản Lác, Mai Châu, Vietnam: tourism advantages, visitor experience and priorities for sustainable development. TRS601.16 / Project 1.",
+    "socialImage": "/assets/images/hero.jpg"
+  },
+  "contentNote": "Content is edited through Pages CMS and deployed automatically by GitHub Actions.",
+  "permissionNote": "Identifiable photographs and recordings are published only with participant permission. Items marked Pending remain unpublished until consent is recorded."
+}

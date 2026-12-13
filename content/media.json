@@ -1,0 +1,70 @@
+{
+  "kicker": "Video & recordings",
+  "heading": "The interview film",
+  "intro": "The edited interview recording gives viewers a direct, anonymised sense of how international visitors described Bản Lác: its landscape, hospitality, quietness and future. The conversations were brief and varied in depth, and the film belongs to exploratory qualitative fieldwork rather than a promotional campaign.",
+  "notice": "The original edited interview video (approximately 12 minutes) and its SRT file were not included in the supplied materials. A 20-second, clearly labelled placeholder reel is currently served so that playback, controls and WebVTT captions can be tested. Replace the source and subtitle files through Pages CMS once the real film and verified captions are available.",
+  "videos": [
+    {
+      "id": "interview-film",
+      "title": "Voices from Bản Lác",
+      "subtitleTitle": "Edited interview film · approximately 12 minutes",
+      "description": "A short edited record of semi-structured interviews with international visitors in Bản Lác. The final cut will be published with anonymised captions and participant permission.",
+      "src": "/assets/videos/interview.mp4",
+      "externalUrl": "",
+      "poster": "/assets/images/interview-poster.jpg",
+      "subtitleSrc": "/assets/subtitles/interview.vtt",
+      "subtitleLanguage": "en",
+      "subtitleLabel": "English",
+      "duration": "12 minutes (full film pending)",
+      "category": "Main interview",
+      "featured": true,
+      "published": true,
+      "order": 1,
+      "status": "Placeholder reel loaded",
+      "externalUrlNote": "Large film? Host it externally and paste a direct MP4/WebM link in \"External video URL\" through Pages CMS. If that field is filled it overrides the uploaded file; leave it empty to use the file stored in the repository. Direct media files only — no YouTube or Facebook page links."
+    }
+  ],
+  "specsHeading": "Film details",
+  "specs": [
+    {
+      "label": "Research topic",
+      "value": "International tourist views on Bản Lác's advantages"
+    },
+    {
+      "label": "Location",
+      "value": "Bản Lác, Mai Châu, Vietnam"
+    },
+    {
+      "label": "Interview format",
+      "value": "Semi-structured conversations · eight encounters represented"
+    },
+    {
+      "label": "Approximate full duration",
+      "value": "12 minutes"
+    },
+    {
+      "label": "Subtitle file",
+      "value": "WebVTT · English"
+    }
+  ],
+  "captionsHeading": "Subtitles & access",
+  "captionsText": "Captions are supplied as a WebVTT track. Use the CC button in the player to turn them on or off. Personal names are removed from captions to protect participant privacy, and obvious transcription errors are corrected only after checking against the recording.",
+  "consentHeading": "Publication & consent",
+  "consentText": "Do not publish an identifiable recording without specific permission. Where a participant has not consented to identifiable video, use audio with anonymised captions or omit the clip. Replace the placeholder and confirm consent through Pages CMS before submission.",
+  "additionalHeading": "Additional recordings",
+  "additionalIntro": "This space is reserved for future field trip recap videos and additional interview recordings. Add new items in content/media.json; published entries appear automatically below the main film.",
+  "additional": [
+    {
+      "title": "Field trip recap",
+      "description": "A planned short recap of the group's fieldwork in Mai Châu: the journey, the village walk and the interview process.",
+      "status": "Awaiting footage",
+      "published": false
+    },
+    {
+      "title": "Village walk · ambient recording",
+      "description": "A reserved slot for a short, non-identifiable recording capturing the everyday sound and atmosphere of Bản Lác.",
+      "status": "Coming later",
+      "published": false
+    }
+  ]
+}

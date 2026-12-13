@@ -1,0 +1,690 @@
+# Pages CMS configuration — https://pagescms.org/docs/
+# Editing this file is never required for everyday content updates.
+# All public copy and media paths are stored in /content and /public/assets.
+
+media:
+  - name: images
+    label: Photographs & poster images
+    input: public/assets/images
+    output: /assets/images
+    categories: [image]
+    rename: safe
+    maxsize: 8MB
+
+  - name: videos
+    label: Video files
+    input: public/assets/videos
+    output: /assets/videos
+    categories: [video]
+    rename: safe
+    maxsize: 50MB
+
+  - name: subtitles
+    label: Subtitle files
+    input: public/assets/subtitles
+    output: /assets/subtitles
+    extensions: [vtt, srt]
+    rename: safe
+    maxsize: 2MB
+
+content:
+  # ------------------------------------------------------------------
+  # Site identity, navigation and academic credits
+  # ------------------------------------------------------------------
+  - name: site-settings
+    label: Site settings
+    type: file
+    path: content/site-settings.json
+    fields:
+      - name: siteName
+        type: string
+        required: true
+        description: Used in the browser title and metadata.
+
+      - name: wordmarkPrimary
+        type: string
+        label: Wordmark (main)
+      - name: wordmarkSecondary
+        type: string
+        label: Wordmark (secondary)
+
+      - name: nav
+        label: Main navigation
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+            required: true
+          - name: path
+            type: string
+            required: true
+            description: Use a site path such as `/`, `/report`, `/photos` or `/media`.
+
+      - name: navigationCta
+        label: Navigation button
+        type: object
+        fields:
+          - name: label
+            type: string
+          - name: path
+            type: string
+
+      - name: course
+        type: string
+      - name: group
+        type: string
+      - name: location
+        type: string
+
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - name: statement
+            type: text
+          - name: note
+            type: text
+          - name: copyright
+            type: string
+          - name: credits
+            type: string
+
+      - name: academic
+        label: Academic information
+        type: object
+        fields:
+          - name: institution
+            type: string
+          - name: course
+            type: string
+          - name: group
+            type: string
+          - name: lecturer
+            type: string
+          - name: submission
+            type: string
+
+      - name: seo
+        label: Search & social sharing
+        type: object
+        fields:
+          - name: defaultDescription
+            type: text
+          - name: socialImage
+            type: image
+            options:
+              media: images
+
+      - name: contentNote
+        type: text
+      - name: permissionNote
+        type: text
+
+  # ------------------------------------------------------------------
+  # Team
+  # ------------------------------------------------------------------
+  - name: team
+    label: Team & academic details
+    type: file
+    path: content/team.json
+    fields:
+      - name: heading
+        type: string
+      - name: intro
+        type: text
+      - name: members
+        label: Student members
+        description: Use editable placeholders until verified names are supplied. Do not copy names from another class.
+        type: object
+        list: true
+        fields:
+          - name: name
+            type: string
+          - name: role
+            type: string
+      - name: lecturer
+        type: object
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: course
+        type: object
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: group
+        type: object
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: institution
+        type: object
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: submissionDate
+        type: object
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: acknowledgement
+        type: text
+      - name: permissionStatus
+        type: text
+
+  # ------------------------------------------------------------------
+  # Homepage
+  # ------------------------------------------------------------------
+  - name: home
+    label: Homepage
+    type: file
+    path: content/home.json
+    fields:
+      - name: eyebrow
+        type: string
+      - name: title
+        label: Hero headline
+        type: string
+      - name: titleAccent
+        label: Hero headline — accent line
+        type: string
+        description: Optional second line, displayed in italic beneath the main headline.
+      - name: projectTitle
+        label: Full project title
+        type: string
+      - name: subtitle
+        type: text
+      - name: location
+        type: string
+      - name: course
+        type: string
+
+      - name: heroImage
+        type: image
+        options:
+          media: images
+      - name: heroAlt
+        type: text
+        description: Describe the image for screen readers and search engines.
+      - name: heroImageNote
+        type: text
+      - name: heroCaption
+        type: string
+      - name: heroMeta
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: heroActions
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: path
+            type: string
+          - name: style
+            type: select
+            options:
+              values: [solid, outline]
+
+      - name: overviewKicker
+        type: string
+      - name: overviewTitle
+        type: string
+      - name: overview
+        type: text
+        list: true
+      - name: objectives
+        type: text
+        list: true
+      - name: researchQuestions
+        label: Research questions (keep unchanged)
+        type: text
+        list: true
+        description: Preserve the original three research questions from the approved project brief.
+
+      - name: glanceKicker
+        type: string
+      - name: glance
+        type: object
+        list: true
+        fields:
+          - name: value
+            type: string
+          - name: label
+            type: string
+          - name: note
+            type: string
+      - name: glanceNote
+        type: text
+
+      - name: questionsKicker
+        type: string
+      - name: questionsTitle
+        type: string
+      - name: questionsIntro
+        type: text
+
+      - name: fieldTripKicker
+        type: string
+      - name: fieldTripTitle
+        type: string
+      - name: fieldTrip
+        type: text
+        list: true
+      - name: fieldTripFacts
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: fieldTripImage
+        type: image
+        options:
+          media: images
+      - name: fieldTripImageAlt
+        type: text
+      - name: fieldTripImageCaption
+        type: string
+      - name: quote
+        type: object
+        fields:
+          - name: text
+            type: text
+            description: Only use a quotation after checking it against the original interview record.
+          - name: attribution
+            type: string
+          - name: status
+            type: string
+          - name: verified
+            label: Verified against the records
+            type: boolean
+
+      - name: findingsKicker
+        type: string
+      - name: findingsTitle
+        type: string
+      - name: findingsIntro
+        type: text
+
+      - name: featuredPhotoIds
+        label: Featured gallery photo IDs
+        type: string
+        list: true
+        description: Must match IDs in the Photo Gallery content file.
+      - name: photosKicker
+        type: string
+      - name: photosTitle
+        type: string
+      - name: photosIntro
+        type: text
+      - name: mediaKicker
+        type: string
+      - name: mediaTitle
+        type: string
+      - name: featuredVideoId
+        type: string
+
+      - name: reportPage
+        label: Report page header
+        type: object
+        fields:
+          - name: kicker
+            type: string
+          - name: title
+            type: string
+          - name: intro
+            type: text
+          - name: statusLabel
+            type: string
+          - name: asideNote
+            type: text
+
+      - name: sections
+        label: Homepage section visibility
+        type: object
+        fields:
+          - name: overview
+            type: boolean
+          - name: glance
+            type: boolean
+          - name: questions
+            type: boolean
+          - name: fieldTrip
+            type: boolean
+          - name: findings
+            type: boolean
+          - name: photos
+            type: boolean
+          - name: media
+            type: boolean
+
+      - name: cta
+        label: Closing call to action
+        type: object
+        fields:
+          - name: kicker
+            type: string
+          - name: title
+            type: string
+          - name: text
+            type: text
+          - name: label
+            type: string
+          - name: path
+            type: string
+
+  # ------------------------------------------------------------------
+  # Research report
+  # ------------------------------------------------------------------
+  - name: report
+    label: Research report
+    type: collection
+    path: content/report
+    filename: "{primary}.md"
+    view:
+      fields: [order, title, status, published]
+      primary: title
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: title
+        type: string
+        required: true
+        description: Keep the academic numbering, e.g. "3. Methods".
+      - name: order
+        type: number
+        required: true
+      - name: published
+        type: boolean
+        default: true
+      - name: status
+        type: string
+        description: Visible editorial status, e.g. "Exploratory findings" or "Eight interview encounters".
+      - name: summary
+        type: text
+      - name: body
+        type: rich-text
+
+  # ------------------------------------------------------------------
+  # Photo gallery
+  # ------------------------------------------------------------------
+  - name: gallery
+    label: Photo gallery
+    type: file
+    path: content/gallery.json
+    fields:
+      - name: kicker
+        type: string
+      - name: heading
+        type: string
+      - name: intro
+        type: text
+      - name: notice
+        type: text
+      - name: categories
+        type: string
+        list: true
+      - name: coverageHeading
+        type: string
+      - name: coverageNote
+        type: text
+      - name: coverage
+        label: Interview encounter coverage
+        description: Track each of the eight fieldwork encounters. Leave every entry as "Pending" until the original photograph and written permission are on file.
+        type: object
+        list: true
+        fields:
+          - name: participant
+            label: Encounter
+            type: string
+          - name: groupPhoto
+            label: Group photograph status
+            type: select
+            options:
+              values: [Pending, On file, Consent confirmed, Not applicable]
+      - name: permissionNote
+        type: text
+
+      - name: photos
+        label: Photographs
+        description: Drag to reorder. Unpublish an entry to hide it from the public gallery.
+        type: object
+        list: true
+        fields:
+          - name: id
+            type: string
+            required: true
+            description: A stable, unique ID, e.g. "photo-07". The homepage references this ID.
+          - name: image
+            type: image
+            options:
+              media: images
+            description: Upload the photograph, or leave empty if documentation is still pending.
+          - name: title
+            type: string
+            required: true
+          - name: caption
+            type: text
+          - name: alt
+            type: text
+            description: Required for accessibility and to credit consent conditions.
+          - name: category
+            type: select
+            options:
+              values:
+                - Bản Lác Landscape
+                - Field Trip Activities
+                - Interviews and Tourist Interactions
+          - name: order
+            type: number
+          - name: featured
+            type: boolean
+          - name: published
+            type: boolean
+          - name: status
+            type: select
+            options:
+              values:
+                - Field photograph
+                - Reference image
+                - Awaiting photograph
+          - name: permission
+            type: string
+            description: Publication consent or a clear statement that the item is an illustrative reference.
+
+  # ------------------------------------------------------------------
+  # Video library
+  # ------------------------------------------------------------------
+  - name: media
+    label: Video library
+    type: file
+    path: content/media.json
+    fields:
+      - name: kicker
+        type: string
+      - name: heading
+        type: string
+      - name: intro
+        type: text
+      - name: notice
+        type: text
+
+      - name: videos
+        label: Video recordings
+        description: Add, replace, reorder or hide recordings. Upload a file to the repository, or paste a direct external video URL in "External video URL" (it takes priority over the uploaded file).
+        type: object
+        list: true
+        fields:
+          - name: id
+            type: string
+            required: true
+            description: A stable, unique ID. The homepage references this ID.
+          - name: title
+            type: string
+            required: true
+          - name: subtitleTitle
+            type: string
+          - name: description
+            type: text
+          - name: src
+            label: Uploaded video file
+            type: file
+            options:
+              media: videos
+            description: Choose a video file stored in public/assets/videos. Leave this empty if you use an external URL.
+          - name: externalUrl
+            label: External video URL
+            type: string
+            description: "For films too large for GitHub: paste a direct link to an MP4/WebM file, e.g. https://cdn.example.com/interview.mp4. If filled, this overrides the uploaded file. Do not paste a YouTube, Vimeo or Facebook page URL — the player needs a direct media file."
+
+          - name: poster
+            label: Poster image
+            type: image
+            options:
+              media: images
+          - name: subtitleSrc
+            label: WebVTT subtitle file
+            type: file
+            options:
+              media: subtitles
+            description: Upload a .vtt file. Timing must match the video source.
+          - name: subtitleLanguage
+            type: string
+            default: en
+          - name: subtitleLabel
+            type: string
+            default: English
+          - name: duration
+            type: string
+          - name: category
+            type: string
+          - name: featured
+            type: boolean
+          - name: published
+            type: boolean
+          - name: order
+            type: number
+          - name: status
+            type: string
+          - name: externalUrlNote
+            type: text
+
+      - name: specsHeading
+        type: string
+      - name: specs
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: value
+            type: string
+      - name: captionsHeading
+        type: string
+      - name: captionsText
+        type: text
+      - name: consentHeading
+        type: string
+      - name: consentText
+        type: text
+      - name: additionalHeading
+        type: string
+      - name: additionalIntro
+        type: text
+      - name: additional
+        label: Reserved additional media
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+          - name: description
+            type: text
+          - name: status
+            type: string
+          - name: published
+            type: boolean
+
+  # ------------------------------------------------------------------
+  # Research findings
+  # ------------------------------------------------------------------
+  - name: findings
+    label: Research findings
+    type: file
+    path: content/findings.json
+    fields:
+      - name: kicker
+        type: string
+      - name: heading
+        type: string
+      - name: intro
+        type: text
+      - name: evidenceNote
+        type: text
+      - name: themes
+        label: Research themes
+        description: Only add quotations supported by verified records. Never invent participant data or attributions.
+        type: object
+        list: true
+        fields:
+          - name: id
+            type: string
+            required: true
+          - name: letter
+            type: string
+          - name: name
+            type: string
+            required: true
+          - name: short
+            type: text
+          - name: detail
+            type: text
+          - name: quotes
+            type: object
+            list: true
+            fields:
+              - name: text
+                type: text
+              - name: attribution
+                type: string
+              - name: participant
+                type: string
+                description: Leave as "Not attributed" unless the original records establish a verified code.
+              - name: verified
+                type: boolean
+          - name: photo
+            type: image
+            options:
+              media: images
+          - name: order
+            type: number
+          - name: published
+            type: boolean
+
+actions:
+  - name: deploy
+    label: Publish site now
+    workflow: deploy.yml
+
+settings:
+  content:
+    merge: true

@@ -1,0 +1,153 @@
+{
+  "eyebrow": "TRS601.16 · Project 1 · Field research",
+  "title": "The Bản Lác",
+  "titleAccent": "they hope to keep.",
+  "projectTitle": "International Tourist Views on Bản Lác: Tourism Advantages, Visitor Experience and Priorities for Sustainable Development",
+  "subtitle": "Understanding what makes Bản Lác special through the perspectives and experiences of international visitors.",
+  "location": "Bản Lác, Mai Châu, Vietnam",
+  "course": "TRS601.16 · Project 1",
+  "heroImage": "/assets/images/hero.jpg",
+  "heroAlt": "Rice fields and traditional stilt houses in the Mai Châu valley beneath layered limestone mountains.",
+  "heroImageNote": "Reference landscape image — replace with an original field photograph through Pages CMS.",
+  "heroCaption": "Mai Châu valley, Hòa Bình Province · Field research context",
+  "heroMeta": [
+    {
+      "label": "Research approach",
+      "value": "Qualitative interviews"
+    },
+    {
+      "label": "Interview coverage",
+      "value": "Eight encounters represented"
+    },
+    {
+      "label": "Fieldwork",
+      "value": "Bản Lác, Mai Châu"
+    }
+  ],
+  "heroActions": [
+    {
+      "label": "Explore the report",
+      "path": "/report",
+      "style": "solid"
+    },
+    {
+      "label": "View field media",
+      "path": "/photos",
+      "style": "outline"
+    }
+  ],
+  "overviewKicker": "The project",
+  "overviewTitle": "A quiet valley, seen through outside eyes.",
+  "overview": [
+    "Bản Lác's appeal is closely connected to its natural setting and rural character. This project asks which features international visitors value, how those features shape the visitor experience, and what they believe should be protected as tourism develops.",
+    "The fieldwork is qualitative and exploratory. Eight interview encounters are represented; some involved companions who responded together, so the number of independent individual responses is difficult to establish. The conversations were brief and varied in depth.",
+    "This website presents the research context, the full report, six planned photograph entries and the interview recording. It separates what visitors said from the team's interpretation, and marks placeholders until the original field assets are supplied."
+  ],
+  "objectives": [
+    "Identify the features international visitors see as Bản Lác's main advantages.",
+    "Understand how those advantages affect the visitor experience, including practical difficulties such as communication.",
+    "Identify what visitors believe should be protected or improved for future tourism development."
+  ],
+  "researchQuestions": [
+    "What do international tourists see as Bản Lác's main advantages?",
+    "How do these advantages affect their travel experience?",
+    "What should Bản Lác protect or improve for future tourism development?"
+  ],
+  "glanceKicker": "Research at a glance",
+  "glance": [
+    {
+      "value": "08",
+      "label": "interview encounters represented",
+      "note": "Brief conversations · varied depth"
+    },
+    {
+      "value": "Semi",
+      "label": "structured conversations",
+      "note": "Exploratory qualitative fieldwork"
+    },
+    {
+      "value": "05",
+      "label": "themes from the fieldwork",
+      "note": "Thematic approach (Braun & Clarke, 2006)"
+    },
+    {
+      "value": "01",
+      "label": "field site in Mai Châu",
+      "note": "Bản Lác · community and countryside"
+    }
+  ],
+  "glanceNote": "Some interview encounters involved companions who responded together, so the number of independent individual responses cannot be established. The findings are exploratory and do not represent all international tourists.",
+  "questionsKicker": "Research questions",
+  "questionsTitle": "Three questions guide the fieldwork.",
+  "questionsIntro": "The three research questions are reproduced unchanged from the project report.",
+  "fieldTripKicker": "The place",
+  "fieldTripTitle": "A valley shaped by rice, textiles and hospitality.",
+  "fieldTrip": [
+    "Bản Lác sits among the rice fields and limestone ridges of Mai Châu. Traditional stilt houses, vegetable gardens and craft work remain part of the village landscape, while homestays and small restaurants have become part of its visitor economy.",
+    "That combination is the starting point for the research. Visitors encounter a place that is both a working community and a destination — a place where the line between an authentic local experience and a staged visitor experience is constantly being negotiated."
+  ],
+  "fieldTripFacts": [
+    {
+      "label": "District",
+      "value": "Mai Châu, Hòa Bình"
+    },
+    {
+      "label": "Cultural setting",
+      "value": "White Thai village"
+    },
+    {
+      "label": "Livelihoods",
+      "value": "Rice, crafts, homestays"
+    },
+    {
+      "label": "Tourism model",
+      "value": "Community-based"
+    }
+  ],
+  "fieldTripImage": "/assets/images/photo-01.jpg",
+  "fieldTripImageAlt": "Close detail of traditional Thai hand-weaving on a wooden loom.",
+  "fieldTripImageCaption": "Traditional textile work · reference image, to be replaced with field photography",
+  "quote": {
+    "text": "We need to keep it quiet and to keep the nature.",
+    "attribution": "Interview excerpt · anonymised",
+    "status": "Fieldwork quotation",
+    "verified": true
+  },
+  "findingsKicker": "Research themes",
+  "findingsTitle": "What visitors noticed.",
+  "findingsIntro": "Five themes organise the fieldwork: the landscape, the peaceful atmosphere, hospitality and communication, everyday cultural encounters, and the wish to protect the village’s character.",
+  "featuredPhotoIds": [
+    "photo-01",
+    "photo-02",
+    "photo-03"
+  ],
+  "photosKicker": "Field photography",
+  "photosTitle": "A first look at the fieldwork.",
+  "photosIntro": "Six gallery slots document landscape, fieldwork and interviews. Reference imagery is clearly marked; the remaining slots will be completed with original, consented field photographs.",
+  "mediaKicker": "The recording",
+  "mediaTitle": "In their own words.",
+  "featuredVideoId": "interview-film",
+  "reportPage": {
+    "kicker": "The research report",
+    "title": "International tourist views on Bản Lác.",
+    "intro": "The report explores the features international visitors value, how those features shape their experience, and the priorities they identify for sustainable development.",
+    "statusLabel": "Exploratory fieldwork report",
+    "asideNote": "The evidence comes from eight brief interview encounters, with uneven question coverage and different lengths of stay. Findings are initial indications, not general claims."
+  },
+  "sections": {
+    "overview": true,
+    "glance": true,
+    "questions": true,
+    "fieldTrip": true,
+    "findings": true,
+    "photos": true,
+    "media": true
+  },
+  "cta": {
+    "kicker": "Field report",
+    "title": "Read the study, the evidence and the open questions.",
+    "text": "The report brings together the analytical framework, methodology, findings, discussion and recommendations. It is an exploratory study, and its limits are stated openly.",
+    "label": "Read the full report",
+    "path": "/report"
+  }
+}

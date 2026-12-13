@@ -1,0 +1,91 @@
+{
+  "kicker": "Fieldwork findings",
+  "heading": "Five themes from the conversations",
+  "intro": "The findings describe the clearest patterns across the interview encounters. They represent the views expressed during this fieldwork, not all international visitors' opinions.",
+  "evidenceNote": "Short quotations illustrate the views expressed and are reproduced from the project report. Personal and identifying details are omitted; no participant codes are claimed and no counts are inferred. Answers shared by companions cannot be separated confidently.",
+  "themes": [
+    {
+      "id": "landscape",
+      "letter": "A",
+      "name": "Landscape is the strongest attraction",
+      "short": "Mountains, rice fields, greenery and the wider countryside.",
+      "detail": "Visitors most often praised the mountains, rice fields, greenery and open countryside. Several wanted to experience nature beyond Vietnam's larger cities and associated the landscape with beauty, calm and relaxation. For some, observing rice cultivation also connected the scenery with everyday rural life.",
+      "quotes": [
+        {
+          "text": "We wanted to see the landscape and all of the rice fields, the mountains.",
+          "attribution": "Interview excerpt · anonymised",
+          "participant": "Not attributed",
+          "verified": true
+        }
+      ],
+      "photo": "/assets/images/photo-03.jpg",
+      "order": 1,
+      "published": true
+    },
+    {
+      "id": "peaceful-atmosphere",
+      "letter": "B",
+      "name": "A peaceful, less commercial atmosphere",
+      "short": "Quiet, slower and less tourist-oriented than places visited earlier.",
+      "detail": "Bản Lác was often described as quiet, peaceful or less tourist-oriented than places visited earlier in the trip. Comparisons with busier destinations helped explain the appeal of a slower rural setting. Some visitors described it as more authentic; this reflects personal impressions rather than an objective comparison.",
+      "quotes": [
+        {
+          "text": "Less touristic and more authentic.",
+          "attribution": "Interview excerpt · anonymised",
+          "participant": "Not attributed",
+          "verified": true
+        }
+      ],
+      "photo": "/assets/images/photo-02.jpg",
+      "order": 2,
+      "published": true
+    },
+    {
+      "id": "hospitality-communication",
+      "letter": "C",
+      "name": "Hospitality, food and communication",
+      "short": "Kind and helpful hosts and local meals, with language a practical difficulty for some.",
+      "detail": "Visitors generally described residents and hosts as kind, friendly and helpful, and local meals were praised. One visitor explained that an English-speaking host helped the group understand the area and find places to visit, while other comments noted that limited shared language could make communication harder. Several visitors reported no particular problems. These comments suggest that practical communication support could improve access to services without changing the village's character.",
+      "quotes": [
+        {
+          "text": "The people are very kind and helpful.",
+          "attribution": "Interview excerpt · anonymised",
+          "participant": "Not attributed",
+          "verified": true
+        }
+      ],
+      "photo": "",
+      "order": 3,
+      "published": true
+    },
+    {
+      "id": "cultural-encounters",
+      "letter": "D",
+      "name": "Everyday cultural encounters",
+      "short": "Rice cultivation, Thai textile-making and local dishes encountered informally.",
+      "detail": "Some visitors learned about local life by observing rice cultivation, passing places where Thai textiles were made and trying local dishes. These were often informal encounters rather than organised programmes, but they added cultural interest to the visit.",
+      "quotes": [],
+      "photo": "/assets/images/photo-01.jpg",
+      "order": 4,
+      "published": true
+    },
+    {
+      "id": "protect-character",
+      "letter": "E",
+      "name": "Protecting landscape and local character",
+      "short": "Retain the natural scenery, quiet atmosphere and local culture.",
+      "detail": "When asked about future development, visitors often had no specific improvement to suggest. The clearest priority was to retain the natural scenery, quiet atmosphere and local culture. One comment cautioned against too many hotels and tourist-oriented restaurants.",
+      "quotes": [
+        {
+          "text": "We need to keep it quiet and to keep the nature.",
+          "attribution": "Interview excerpt · anonymised",
+          "participant": "Not attributed",
+          "verified": true
+        }
+      ],
+      "photo": "",
+      "order": 5,
+      "published": true
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "kicker": "Gallery",
+  "heading": "Field photographs",
+  "intro": "An editorial record of the landscape around Bản Lác, the research team's fieldwork and the conversations with international visitors. Six entries are planned; the gallery can grow through Pages CMS.",
+  "notice": "The original six field photographs were not included in the supplied project materials. Three landscape and craft reference images are shown as visual placeholders and are labelled as such; they must be replaced with original field photography. No group or interview photograph is represented here by stock or generated imagery.",
+  "categories": [
+    "Bản Lác Landscape",
+    "Field Trip Activities",
+    "Interviews and Tourist Interactions"
+  ],
+  "coverageHeading": "Documentation coverage",
+  "coverageNote": "The fieldwork is represented by eight interview encounters, some involving companions who responded together. The planned six-photograph set does not confirm a group photograph for every encounter. Track each encounter below and update a status only when the original image and written permission are on file.",
+  "coverage": [
+    {
+      "participant": "Encounter 01",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "Encounter 02",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "Encounter 03",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "Encounter 04",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "Encounter 05",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "Encounter 06",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "Encounter 07",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "Encounter 08",
+      "groupPhoto": "Pending"
+    }
+  ],
+  "permissionNote": "Identifiable photographs are published only with explicit permission. Add a publication note to each caption where consent applies.",
+  "photos": [
+    {
+      "id": "photo-01",
+      "image": "/assets/images/photo-01.jpg",
+      "title": "Threads of the valley",
+      "caption": "A detail of traditional Thai hand-weaving. Textile work is part of the cultural landscape visitors described, and a reference image currently stands in for original field photography.",
+      "alt": "Hands weaving colourful cotton threads on a traditional wooden floor loom in warm light.",
+      "category": "Field Trip Activities",
+      "order": 1,
+      "featured": true,
+      "published": true,
+      "status": "Reference image",
+      "permission": "Illustrative reference — no participant depicted"
+    },
+    {
+      "id": "photo-02",
+      "image": "/assets/images/photo-02.jpg",
+      "title": "The lane through Bản Lác",
+      "caption": "A stilt-house lane opening onto rice fields, with woven textiles and kitchen gardens at the edge of the village. Reference image; replace with a photograph taken during fieldwork.",
+      "alt": "A narrow dirt lane lined with traditional wooden stilt houses, bamboo fences and green rice fields.",
+      "category": "Bản Lác Landscape",
+      "order": 2,
+      "featured": true,
+      "published": true,
+      "status": "Reference image",
+      "permission": "Illustrative reference — no participant depicted"
+    },
+    {
+      "id": "photo-03",
+      "image": "/assets/images/photo-03.jpg",
+      "title": "Rice fields before the mountains",
+      "caption": "Layered paddies and limestone ridges around Mai Châu. These are the views most often associated with the valley's comparative advantage as a destination.",
+      "alt": "Curving emerald rice terraces in a wide mountain valley at golden hour.",
+      "category": "Bản Lác Landscape",
+      "order": 3,
+      "featured": true,
+      "published": true,
+      "status": "Reference image",
+      "permission": "Illustrative reference — no participant depicted"
+    },
+    {
+      "id": "photo-04",
+      "image": "",
+      "title": "The research team in the field",
+      "caption": "Planned documentation of the group's fieldwork in Bản Lác. Upload the original photograph through Pages CMS; do not substitute a stock image.",
+      "alt": "Placeholder for a field photograph of the research team in Bản Lác.",
+      "category": "Field Trip Activities",
+      "order": 4,
+      "featured": false,
+      "published": true,
+      "status": "Awaiting photograph",
+      "permission": "Pending — confirm consent for all group members"
+    },
+    {
+      "id": "photo-05",
+      "image": "",
+      "title": "Conversation with an international visitor",
+      "caption": "Planned group photograph from one of the interview encounters. A photograph may only be published if the participant gave permission for identifiable use.",
+      "alt": "Placeholder for a consented group photograph from an interview.",
+      "category": "Interviews and Tourist Interactions",
+      "order": 5,
+      "featured": false,
+      "published": true,
+      "status": "Awaiting photograph",
+      "permission": "Pending — identifiable image"
+    },
+    {
+      "id": "photo-06",
+      "image": "",
+      "title": "Interview notes and consent",
+      "caption": "Planned documentation of the interview setting. Records that identify a participant must be anonymised before publication.",
+      "alt": "Placeholder for a photograph of an interview setting in Bản Lác.",
+      "category": "Interviews and Tourist Interactions",
+      "order": 6,
+      "featured": false,
+      "published": true,
+      "status": "Awaiting photograph",
+      "permission": "Pending — remove names from any visible notes"
+    }
+  ]
+}
