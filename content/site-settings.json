@@ -3,12 +3,27 @@
   "wordmarkPrimary": "TRS601",
   "wordmarkSecondary": "GROUP 03",
   "nav": [
-    { "label": "Home", "path": "/" },
-    { "label": "Report", "path": "/report" },
-    { "label": "Photos", "path": "/photos" },
-    { "label": "Media", "path": "/media" }
+    {
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "label": "Report",
+      "path": "/report"
+    },
+    {
+      "label": "Photos",
+      "path": "/photos"
+    },
+    {
+      "label": "Media",
+      "path": "/media"
+    }
   ],
-  "navigationCta": { "label": "Read the report", "path": "/report" },
+  "navigationCta": {
+    "label": "Read the report",
+    "path": "/report"
+  },
   "course": "TRS601",
   "group": "Group 3",
   "location": "Bản Lác, Mai Châu, Vietnam",
@@ -19,7 +34,7 @@
     "credits": "Qualitative field research · Mai Châu, Hòa Bình Province, Vietnam"
   },
   "academic": {
-    "institution": "[University name]",
+    "institution": "FPT University",
     "course": "TRS601 — Tourism Research",
     "group": "Group 3",
     "lecturer": "[Lecturer name]",
