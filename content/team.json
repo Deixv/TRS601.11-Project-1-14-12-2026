@@ -2,16 +2,43 @@
   "heading": "Project team",
   "intro": "Student names, roles, lecturer information and the submission date are deliberately left as editable placeholders. They are not reproduced from any reference document and can be completed through Pages CMS before submission.",
   "members": [
-    { "name": "[Student name 01]", "role": "[Role / contribution]" },
-    { "name": "[Student name 02]", "role": "[Role / contribution]" },
-    { "name": "[Student name 03]", "role": "[Role / contribution]" },
-    { "name": "[Student name 04]", "role": "[Role / contribution]" }
+    {
+      "name": "Nguyễn Thành Vinh",
+      "role": "Leader / Interviewer / Web developer / Video Editor / Researcher / Report Creator"
+    },
+    {
+      "name": "Vũ Minh Lực",
+      "role": "Member / Recorder / Interviewer"
+    },
+    {
+      "name": "[Student name 03]",
+      "role": "[Role / contribution]"
+    },
+    {
+      "name": "[Student name 04]",
+      "role": "[Role / contribution]"
+    }
   ],
-  "lecturer": { "label": "Course lecturer", "value": "[Lecturer name]" },
-  "course": { "label": "Course", "value": "TRS601" },
-  "group": { "label": "Group", "value": "Group 3" },
-  "institution": { "label": "Institution", "value": "[University name]" },
-  "submissionDate": { "label": "Submission date", "value": "[Submission date]" },
+  "lecturer": {
+    "label": "Course lecturer",
+    "value": "[Lecturer name]"
+  },
+  "course": {
+    "label": "Course",
+    "value": "TRS601"
+  },
+  "group": {
+    "label": "Group",
+    "value": "Group 3"
+  },
+  "institution": {
+    "label": "Institution",
+    "value": "FPT University"
+  },
+  "submissionDate": {
+    "label": "Submission date",
+    "value": "[Submission date]"
+  },
   "acknowledgement": "We are grateful to the international visitors who gave their time and shared their impressions of Bản Lác, and to the local hosts who welcomed the research team.",
   "permissionStatus": "Consent for identifiable photographs and recordings is still being confirmed. Update this statement in content/team.json once documentation is complete — and do not publish identifiable material before that point."
 }
