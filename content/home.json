@@ -136,12 +136,12 @@
   },
   "sections": {
     "overview": true,
-    "glance": true,
-    "questions": true,
-    "fieldTrip": true,
-    "findings": true,
+    "glance": false,
+    "questions": false,
+    "fieldTrip": false,
+    "findings": false,
     "photos": true,
-    "media": true
+    "media": false
   },
   "cta": {
     "kicker": "Field report",
