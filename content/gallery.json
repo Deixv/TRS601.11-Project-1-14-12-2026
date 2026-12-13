@@ -130,6 +130,28 @@
       "published": true,
       "status": "Awaiting photograph",
       "permission": "Pending — remove names from any visible notes"
+    },
+    {
+      "id": "pt07",
+      "image": "/assets/images/ban-lac-mai-chau-9.jpg",
+      "title": "Hillside Eco-Lodge Overlooking Terraced Paddies",
+      "caption": "A thatched-roof hillside eco-lodge with a tiered pool set above green terraced rice paddies and dense bamboo forest, reflecting modern tourism accommodation in the Mai Châu area.",
+      "category": "Bản Lác Landscape",
+      "order": 7,
+      "featured": false,
+      "published": true,
+      "status": "Field photograph"
+    },
+    {
+      "id": "pt8",
+      "image": "/assets/images/banlacmaichau.jpg",
+      "title": "Valley Rice Fields and Thatched Stilt Cluster",
+      "caption": "A sweeping view of patchwork rice paddies across the Mai Châu valley surrounding a hillside cluster of thatched-roof stilt structures against misty forested mountains.",
+      "category": "Bản Lác Landscape",
+      "order": 8,
+      "featured": false,
+      "published": true,
+      "status": "Field photograph"
     }
   ]
 }
