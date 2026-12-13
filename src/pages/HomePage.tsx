@@ -402,7 +402,7 @@ export default function HomePage() {
               {themes.map((theme, index) => (
                 <Link
                   key={theme.id}
-                  to={`/report#theme-${theme.id}`}
+                  to="/report#findings"
                   className={`group flex flex-col bg-ivory p-6 transition-colors duration-300 hover:bg-forest sm:p-7 ${
                     index < 2 ? "lg:col-span-3" : "lg:col-span-2"
                   }`}

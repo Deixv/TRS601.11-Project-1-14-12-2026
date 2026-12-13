@@ -39,16 +39,25 @@ jobs:
           else
             BASE="/$REPO/"
           fi
+          echo "BASE=$BASE" >> "$GITHUB_ENV"
           echo "Building with base path: $BASE"
           npm run build -- --base="$BASE"
 
-      - name: Add SPA fallback and disable Jekyll
+      # vite-plugin-singlefile forces Vite's base to "./", so the real deployment
+      # base is written into the built HTML and read by the app at runtime.
+      - name: Inject deployment base and create SPA fallback
+        shell: bash
         run: |
+          sed -i "s|<meta name=\"site-base\" content=\"/\"|<meta name=\"site-base\" content=\"$BASE\"|" dist/index.html
+          grep -q "name=\"site-base\" content=\"$BASE\"" dist/index.html
           cp dist/index.html dist/404.html
           touch dist/.nojekyll
+          echo "Injected base $BASE into index.html and 404.html"
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

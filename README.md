@@ -107,7 +107,19 @@ The workflow in `.github/workflows/deploy.yml` builds the site on every push to 
    - `https://<user>.github.io/` for a `<user>.github.io` repository.
 5. The build copies `index.html` to `404.html` so that direct links to `/report`, `/photos` and `/media` resolve on GitHub Pages, and writes `.nojekyll`.
 
-To deploy to a custom domain, add a `CNAME` file under `public/` and set the repository Pages domain; the base path detection should be adjusted to `/` in the workflow if you serve from the domain root.
+To deploy to a custom domain, add a `CNAME` file under `public/` and set the repository Pages domain; adjust the base detection to `/` in the workflow if you serve from the domain root.
+
+### How the GitHub Pages base path works
+
+`vite-plugin-singlefile` inlines the JS/CSS and forces Vite's base to `"./"`, which means `import.meta.env.BASE_URL` cannot be trusted for a project subpath. The site therefore resolves its base at runtime (`src/lib/content.ts`) in this order:
+
+1. `<meta name="site-base">` — a non-root value written by the deploy workflow;
+2. an explicit non-root Vite base;
+3. the first URL segment (for example `/my-repository/`), unless it is one of the site's routes.
+
+The workflow's **Inject deployment base** step rewrites the meta tag to `/<repository>/` (or `/` for a `<user>.github.io` repository) before copying `index.html` to `404.html`. The same value drives image, video and subtitle URLs and the router's `basename`, so every page works under a subpath.
+
+**If you deploy a build without the injection step**, the runtime fallback still detects the repository segment, but the workflow is the reliable path for deep links. Do not remove the `<meta name="site-base">` tag from `index.html` or the injection step from the workflow.
 
 ### Manual build with a base path
 
@@ -115,7 +127,12 @@ To deploy to a custom domain, add a `CNAME` file under `public/` and set the rep
 npm run build -- --base="/your-repository-name/"
 ```
 
-All asset references use `import.meta.env.BASE_URL` through helpers in `src/lib/content.ts`, so images, video, subtitles, navigation and router basenames work under a repository subpath.
+For a manual GitHub Pages upload, also set the meta tag before publishing:
+
+```bash
+sed -i 's|<meta name="site-base" content="/"|<meta name="site-base" content="/your-repository-name/"|' dist/index.html
+cp dist/index.html dist/404.html
+```
 
 ---
 
@@ -191,7 +208,8 @@ These are not stylistic preferences; they protect the research:
 | Symptom | Likely cause | Fix |
 | --- | --- | --- |
 | Site loads but images/video 404 | Base path mismatch or file not committed | Check `npm run build -- --base="/repo/"`; confirm files exist under `public/assets/…`; re-run the workflow. |
-| Blank page after deploy | Router basename/base mismatch | Confirm the workflow passes the repository base; verify `basePath` in `src/lib/content.ts`. |
+| 404 page at `/<repo>/`, images broken, logo jumps to `https://<user>.github.io/` | Built without the deployment base: the router and asset URLs assumed the domain root. Fixed by the `<meta name="site-base">` injection. | Push the current code, re-run the workflow, confirm the log says `Injected base /<repo>/ into index.html and 404.html`, then hard-refresh (Ctrl+F5). |
+| Blank page after deploy | Router basename/base mismatch | Confirm the workflow passes the repository base and the injection step ran; verify `basePath` in `src/lib/content.ts`. |
 | Direct `/report` link 404s | `404.html` missing | The workflow copies `dist/index.html` to `dist/404.html`; confirm that step ran. |
 | Pages CMS shows no collections | App not installed or `.pages.yml` invalid | Reinstall the GitHub App for the repository; open Configuration and fix validation errors. |
 | Edits saved but site unchanged | Workflow failed or is still running | Check the repository **Actions** tab; open the failing job log; run **Publish site now**. |

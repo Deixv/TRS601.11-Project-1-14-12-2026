@@ -333,10 +333,55 @@ export function publishedVideos(): Video[] {
     .sort((a, b) => a.order - b.order);
 }
 
+function normaliseBase(value?: string | null): string | null {
+  const raw = (value ?? "").trim();
+  if (!raw || raw === "." || raw === "./") return null;
+  if (/^https?:\/\//i.test(raw)) {
+    try {
+      const path = new URL(raw).pathname;
+      return path.endsWith("/") ? path : `${path}/`;
+    } catch {
+      return null;
+    }
+  }
+  const path = raw.startsWith("/") ? raw : `/${raw}`;
+  return path.endsWith("/") ? path : `${path}/`;
+}
+
+const APP_ROUTES = new Set(["report", "photos", "media", "index.html", "404.html"]);
+
+/**
+ * Determine the path the site is served from.
+ *
+ * `vite-plugin-singlefile` forces Vite's base to "./", so `import.meta.env.BASE_URL`
+ * is not reliable on GitHub Pages project sites. We resolve in this order:
+ *
+ * 1. An explicit non-root Vite base (kept if a future build config supplies one).
+ * 2. The `<meta name="site-base">` value injected by the deploy workflow.
+ * 3. The first URL segment (e.g. `/my-repository/`), unless it is one of our routes,
+ *    which means the site is served from a domain root.
+ */
 export function resolveBasePath(): string {
-  const raw = import.meta.env.BASE_URL || "/";
-  if (raw === "./" || raw === "." || raw === "") return "/";
-  return raw.endsWith("/") ? raw : `${raw}/`;
+  const envBase = normaliseBase(import.meta.env.BASE_URL);
+  if (envBase && envBase !== "/") return envBase;
+
+  let metaBase: string | null = null;
+  if (typeof document !== "undefined") {
+    metaBase = normaliseBase(
+      document.querySelector<HTMLMetaElement>('meta[name="site-base"]')?.content,
+    );
+  }
+
+  if (metaBase && metaBase !== "/") return metaBase;
+
+  if (typeof window !== "undefined") {
+    const [first] = window.location.pathname.split("/").filter(Boolean);
+    if (first && !APP_ROUTES.has(first.toLowerCase())) {
+      return `/${first}/`;
+    }
+  }
+
+  return metaBase ?? "/";
 }
 
 export const basePath = resolveBasePath();
