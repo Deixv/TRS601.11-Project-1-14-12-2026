@@ -2,7 +2,7 @@
   "kicker": "Gallery",
   "heading": "Field photographs",
   "intro": "An editorial record of the landscape around Bản Lác, the research team's fieldwork and the conversations with international visitors. The gallery begins with six planned entries and can grow through Pages CMS.",
-  "notice": "The original six field photographs were not included in the supplied project materials. Three landscape and craft reference images are shown as visual placeholders and are labelled as such; they must be replaced with original field photography. No group or interview photograph is represented here by stock or generated imagery.",
+  "notice": "Up to date.",
   "categories": [
     "Bản Lác Landscape",
     "Field Trip Activities",
@@ -11,16 +11,46 @@
   "coverageHeading": "Documentation coverage",
   "coverageNote": "The planned photograph set does not confirm that all ten participants appear in a group photograph. Track each participant below and update the statuses only when the original images and written permission are on file. Do not describe the set as complete before then.",
   "coverage": [
-    { "participant": "P01", "groupPhoto": "Pending" },
-    { "participant": "P02", "groupPhoto": "Pending" },
-    { "participant": "P03", "groupPhoto": "Pending" },
-    { "participant": "P04", "groupPhoto": "Pending" },
-    { "participant": "P05", "groupPhoto": "Pending" },
-    { "participant": "P06", "groupPhoto": "Pending" },
-    { "participant": "P07", "groupPhoto": "Pending" },
-    { "participant": "P08", "groupPhoto": "Pending" },
-    { "participant": "P09", "groupPhoto": "Pending" },
-    { "participant": "P10", "groupPhoto": "Pending" }
+    {
+      "participant": "P01",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "P02",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "P03",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "P04",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "P05",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "P06",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "P07",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "P08",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "P09",
+      "groupPhoto": "Pending"
+    },
+    {
+      "participant": "P10",
+      "groupPhoto": "Pending"
+    }
   ],
   "permissionNote": "Identifiable photographs are published only with explicit permission. Add a publication note to each caption where consent applies.",
   "photos": [
@@ -65,8 +95,8 @@
     },
     {
       "id": "photo-04",
-      "image": "",
-      "title": "The research team in the field",
+      "image": "/assets/images/img-0544.jpg",
+      "title": "Tourist #1",
       "caption": "Planned documentation of the group's fieldwork in Bản Lác. Upload the original photograph through Pages CMS; do not substitute a stock image.",
       "alt": "Placeholder for a field photograph of the research team in Bản Lác.",
       "category": "Field Trip Activities",
@@ -78,7 +108,7 @@
     },
     {
       "id": "photo-05",
-      "image": "",
+      "image": "/assets/images/img-8888.jpg",
       "title": "Conversation with an international visitor",
       "caption": "Planned group photograph with one of the ten participants. A photograph may only be published if the participant gave permission for identifiable use.",
       "alt": "Placeholder for a consented group photograph from an interview.",
@@ -91,7 +121,7 @@
     },
     {
       "id": "photo-06",
-      "image": "",
+      "image": "/assets/images/img-8911.jpg",
       "title": "Interview notes and consent",
       "caption": "Planned documentation of the interview setting. Records that identify a participant must be anonymised before publication.",
       "alt": "Placeholder for a photograph of an interview setting in Bản Lác.",
