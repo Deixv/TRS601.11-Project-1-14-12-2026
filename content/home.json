@@ -136,9 +136,9 @@
   },
   "sections": {
     "overview": true,
-    "glance": true,
+    "glance": false,
     "questions": true,
-    "fieldTrip": true,
+    "fieldTrip": false,
     "findings": true,
     "photos": true,
     "media": true
