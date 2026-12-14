@@ -2,7 +2,7 @@
   "kicker": "Video & recordings",
   "heading": "The interview film",
   "intro": "The edited interview recording gives viewers a direct, anonymised sense of how international visitors described Bản Lác: its landscape, hospitality, quietness and future. The conversations were brief and varied in depth, and the film belongs to exploratory qualitative fieldwork rather than a promotional campaign.",
-  "notice": "The original edited interview video (approximately 12 minutes) and its SRT file were not included in the supplied materials. A 20-second, clearly labelled placeholder reel is currently served so that playback, controls and WebVTT captions can be tested. Replace the source and subtitle files through Pages CMS once the real film and verified captions are available.",
+  "notice": "The original edited interview video (approximately 12 minutes) and its SRT file are updated in the supplied materials.",
   "videos": [
     {
       "id": "interview-film",
