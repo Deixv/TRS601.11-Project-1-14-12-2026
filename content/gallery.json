@@ -137,7 +137,7 @@
       "title": "Hillside Eco-Lodge Overlooking Terraced Paddies",
       "caption": "A thatched-roof hillside eco-lodge with a tiered pool set above green terraced rice paddies and dense bamboo forest, reflecting modern tourism accommodation in the Mai Châu area.",
       "category": "Bản Lác Landscape",
-      "order": 7,
+      "order": 9,
       "featured": false,
       "published": true,
       "status": "Field photograph"
@@ -150,6 +150,16 @@
       "category": "Bản Lác Landscape",
       "order": 8,
       "featured": false,
+      "published": true,
+      "status": "Field photograph"
+    },
+    {
+      "id": "pt9",
+      "image": "/assets/images/img-5721-cr2.jpg",
+      "title": "Interview tourist at coffee house.",
+      "category": "Interviews and Tourist Interactions",
+      "order": 7,
+      "featured": true,
       "published": true,
       "status": "Field photograph"
     }
