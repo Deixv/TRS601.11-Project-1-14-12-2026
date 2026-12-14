@@ -8,15 +8,19 @@
     },
     {
       "name": "Vũ Minh Lực",
-      "role": "Member / Recorder / Interviewer"
+      "role": "Member / Recorder / Interviewer / Presenter"
     },
     {
-      "name": "[Student name 03]",
-      "role": "[Role / contribution]"
+      "name": "Nguyen Hung Vinh",
+      "role": "Member / Presenter"
     },
     {
-      "name": "[Student name 04]",
-      "role": "[Role / contribution]"
+      "name": "Vu Hoang Tung",
+      "role": "Member / Presenter / Interviewer"
+    },
+    {
+      "name": "Ha Quoc Khanh",
+      "role": "Member / Recorder / Presenter"
     }
   ],
   "lecturer": {
