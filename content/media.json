@@ -19,7 +19,7 @@
       "featured": true,
       "published": true,
       "order": 1,
-      "status": "Placeholder reel loaded",
+      "status": "Updated",
       "externalUrlNote": "Large film? Host it externally and paste a direct MP4/WebM link in \"External video URL\" through Pages CMS. If that field is filled it overrides the uploaded file; leave it empty to use the file stored in the repository. Direct media files only — no YouTube or Facebook page links."
     }
   ],
