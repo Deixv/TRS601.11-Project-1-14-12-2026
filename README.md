@@ -1,4 +1,4 @@
-# Bản Lác Field Study — TRS601.16 / Project 1
+# Bản Lác Field Study — TRS601.11 / Project 1
 
 A production-ready academic field-trip website documenting a qualitative tourism research project in **Bản Lác, Mai Châu, Vietnam**: *International tourist views on Bản Lác: tourism advantages, visitor experience and priorities for sustainable development*.
 
@@ -250,4 +250,4 @@ src/
 
 ## Credits and placeholders
 
-Course **TRS601.16**, Project 1, Group 3, Bản Lác, Mai Châu, Vietnam. Student names, lecturer, institution and submission date are intentionally editable placeholders in `content/team.json` and `content/site-settings.json`; they are not reproduced from another class's materials. The landscape and craft images currently shown are labelled reference imagery, and the video is a labelled placeholder reel pending the research team's original assets and publication consent.
+Course **TRS601.11**, Project 1, Group 3, Bản Lác, Mai Châu, Vietnam. Student names, lecturer, institution and submission date are intentionally editable placeholders in `content/team.json` and `content/site-settings.json`; they are not reproduced from another class's materials. The landscape and craft images currently shown are labelled reference imagery, and the video is a labelled placeholder reel pending the research team's original assets and publication consent.
